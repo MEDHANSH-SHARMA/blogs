@@ -1,0 +1,73 @@
+baseURL: 'https://medhansh-sharma.github.io/'
+languageCode: 'en-us'
+title: 'Medhansh Sharma'
+theme: 'PaperMod'
+
+params:
+  env: production # to enable google analytics, opengraph, twitter-cards and schema
+  title: 'Medhansh Sharma'
+  description: 'Computer Science student at LNMIIT. Currently working as a Data Scientist Intern at Deloitte and as a Trainee at National Informatics Center and GAIL India Limited.'
+  keywords: [Blog, Portfolio, Open Source]
+  author: 'Medhansh Sharma'
+  images: ['<baseURL>/avatar.png']
+  
+  dateformat: 'Jan 2, 2006'
+  defaultTheme: auto # dark, light, auto
+  disableThemeToggle: false
+  
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: true
+  tocopen: false
+
+  homeInfoParams:
+    Title: 'Medhansh Sharma'
+    Content: |
+      Computer Science student at LNMIIT. Currently working as a Data Scientist Intern at Deloitte and as a Trainee at National Informatics Center and GAIL India Limited.
+      
+      In my free time, I work on projects and contribute to open source.
+
+  socialIcons:
+    - name: twitter
+      url: 'https://twitter.com/medhanshsharma2'
+    - name: github
+      url: 'https://github.com/Medhansh404'
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # is necessary
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+
